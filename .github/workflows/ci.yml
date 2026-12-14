@@ -17,6 +17,6 @@ jobs:
     name: prek
     # Pinned to a github-workflows release by full commit SHA, never @main: a
     # change there reaches this repository only when the pin moves.
-    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-prek.yml@0c3f6cd063dd809a39041c734f6b0b539b9d0252 # v0.40.0
+    uses: KevinDeBenedetti/github-workflows/.github/workflows/ci-prek.yml@ae8486c93ac20477936b3d3bee54b09254d51f14 # v0.58.1
     permissions:
       contents: read
