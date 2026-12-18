@@ -10,7 +10,7 @@
 - `CONTRIBUTING.md` — how to report bugs, suggest features, and submit pull requests, and the commit types
 - `SECURITY.md` — private vulnerability reporting, supported versions, and scope
 - `SUPPORT.md` — where to find the docs, ask a question, or report a bug
-- Issue templates (🐛 Bug report, ✨ Feature request; blank issues disabled) and a pull request template whose summary the [pr-description workflow](https://kevindebenedetti.github.io/github-workflows/workflows/pr-description) writes from the commits, where it runs
+- Issue templates (🐛 Bug report, ✨ Feature request; blank issues disabled), written as Problem / Expected / Done when and labelled `needs-triage` so new issues land in triage, and a pull request template whose summary the [pr-description workflow](https://kevindebenedetti.github.io/github-workflows/workflows/pr-description) writes from the commits, where it runs
 - Discussion templates (announcements, general, Q&A) for repositories that enable Discussions
 
 ## Usage
