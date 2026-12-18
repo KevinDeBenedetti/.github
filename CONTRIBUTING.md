@@ -12,10 +12,13 @@ By participating you agree to abide by its terms.
 ## Reporting bugs and suggesting features
 
 - Search the existing issues of the repository first, to avoid duplicates.
-- Use the **🐛 Bug report** template for a bug: clear reproduction steps, the
-  expected vs. actual behavior, and your environment.
-- Use the **✨ Feature request** template for an idea: the problem it solves
-  and the solution you propose.
+- Use the **🐛 Bug report** template for a bug: the problem you observe, clear
+  reproduction steps, the expected behavior, how to confirm the fix, and your
+  environment.
+- Use the **✨ Feature request** template for an idea: the problem it solves,
+  the behavior you expect, and how to confirm it is done.
+- Both templates label a new issue `needs-triage`: the maintainer reviews it
+  before any work starts.
 - Never include secrets, credentials, or personal data in an issue. Report
   security vulnerabilities privately, as described in [SECURITY.md](SECURITY.md).
 - For questions, see [SUPPORT.md](SUPPORT.md).

@@ -1,23 +1,19 @@
 ---
 name: "✨ Feature request"
 about: "Suggest an improvement or a new feature"
-title: "[FEATURE] "
-labels: ["enhancement"]
+title: ""
+labels: ["enhancement", "needs-triage"]
 assignees: []
 ---
 
-## Problem / need
-<!-- Describe the user need or current limitation -->
+## Problem
+<!-- The user need or current limitation -->
 
-## Proposed solution
-<!-- Describe the expected feature -->
+## Expected
+<!-- The behavior or feature you expect; alternatives considered, if any -->
 
-## Alternatives considered
-<!-- List evaluated alternatives if applicable -->
-
-## Acceptance criteria
-- [ ]
-- [ ]
+## Done when
+<!-- How to confirm it is done: a command, a page, an observable result -->
 
 ## Additional context
 <!-- Add screenshots, links, references, or mockups -->

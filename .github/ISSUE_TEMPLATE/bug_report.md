@@ -1,24 +1,24 @@
 ---
 name: "🐛 Bug report"
 about: "Report a bug to help us identify and fix it"
-title: "[BUG] "
-labels: ["bug"]
+title: ""
+labels: ["bug", "needs-triage"]
 assignees: []
 ---
 
-## Bug description
-<!-- Clearly describe the observed problem -->
+## Problem
+<!-- What happens, and where -->
 
 ## Steps to reproduce
 1.
 2.
 3.
 
-## Expected behavior
-<!-- Describe what should happen -->
+## Expected
+<!-- What should happen instead -->
 
-## Actual behavior
-<!-- Describe what actually happens -->
+## Done when
+<!-- How to confirm the bug is fixed: a command, a page, an observable result -->
 
 ## Environment
 - OS:
